@@ -12,16 +12,18 @@ describe('app routing', () => {
 
     expect(screen.getByRole('heading', { level: 1, name: 'Brennan Carson' })).toBeInTheDocument();
     expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
-    expect(
-      screen.getByRole('heading', { level: 2, name: 'SELECTED PROJECTS' }),
-    ).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'LATEST NOTES' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'About' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Projects' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Notes' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Contact' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'LinkedIn' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'GitHub' })).toBeInTheDocument();
+    expect(
+      screen.queryByRole('heading', { level: 2, name: 'SELECTED PROJECTS' }),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('heading', { level: 2, name: 'LATEST NOTES' }),
+    ).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /resume/i })).not.toBeInTheDocument();
     expect(document.querySelector('a[href^="tel:"]')).not.toBeInTheDocument();
     expect(document.body.textContent).not.toMatch(/\b\d{3}[).\s-]+\d{3}[.\s-]+\d{4}\b/);
