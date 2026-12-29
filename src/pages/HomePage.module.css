@@ -1,91 +1,181 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: var(--space-16);
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+/* Hero section */
 .hero {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
-  padding-block: var(--space-16) var(--space-12);
-}
-
-.eyebrow {
-  color: var(--color-accent);
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
+  align-items: center;
+  text-align: center;
+  margin-bottom: var(--space-24);
+  width: 100%;
 }
 
 .name {
   font-size: var(--text-hero);
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+  font-weight: normal;
+  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
 }
 
-.summary {
-  max-width: 40rem;
-  color: var(--color-text-muted);
-  font-size: var(--text-lg);
+.title {
+  font-size: var(--text-xl);
+  color: var(--color-accent);
+  margin-bottom: var(--space-6);
+  font-family: var(--font-mono);
+  font-weight: normal;
+  letter-spacing: 0.05em;
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-3);
-  margin-top: var(--space-4);
-}
-
-.placeholder {
-  color: var(--color-text-muted);
-}
-
-.stack {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
-}
-
-.experienceEntry {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-.experienceHeader {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-2) var(--space-4);
-}
-
-.detailList {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  padding-left: var(--space-6);
-  list-style: disc;
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-  gap: var(--space-4);
-}
-
-.gridItem {
-  display: flex;
-}
-
-.gridItem > * {
-  flex: 1;
-}
-
-.categoryTitle {
-  margin-bottom: var(--space-2);
+.description {
   font-size: var(--text-base);
+  color: var(--color-text-muted);
+  margin-bottom: 0;
+  font-family: var(--font-mono);
+  max-width: 50ch;
 }
 
-.skillList {
+/* Sections */
+.section {
+  width: 100%;
+  margin-bottom: var(--space-24);
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
+  flex-direction: column;
+  align-items: center;
 }
 
-.contactLinks {
+.sectionTitle {
+  font-size: var(--text-lg);
+  color: var(--color-accent);
+  margin-bottom: var(--space-4);
+  font-family: var(--font-mono);
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.separator {
+  width: 100%;
+  max-width: 60ch;
+  height: 1px;
+  background: var(--color-accent);
+  margin-bottom: var(--space-8);
+  opacity: 0.6;
+}
+
+/* Projects list */
+.projectList {
+  width: 100%;
+  max-width: 60ch;
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: var(--space-4);
+}
+
+.projectItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.projectNumber {
+  color: var(--color-text-muted);
+  min-width: 2ch;
+  flex-shrink: 0;
+}
+
+.projectName {
+  flex: 0 0 auto;
+  color: var(--color-text);
+}
+
+.projectDots {
+  flex: 1;
+  border-bottom: 1px dotted var(--color-text-muted);
+  min-width: 1ch;
+  opacity: 0.5;
+  order: 3;
+}
+
+.projectLink {
+  flex-shrink: 0;
+  color: var(--color-accent);
+  text-decoration: none;
+  border: none;
+  font-family: var(--font-mono);
+  padding: var(--space-1) var(--space-2);
+  order: 4;
+}
+
+.projectLink:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.projectLink:focus-visible {
+  outline: 1px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Placeholder text */
+.placeholder {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  text-align: center;
+  max-width: 60ch;
+  line-height: 1.6;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .page {
+    padding: var(--space-8);
+  }
+
+  .hero {
+    margin-bottom: var(--space-16);
+  }
+
+  .name {
+    font-size: clamp(1.75rem, 10vw, 3rem);
+  }
+
+  .section {
+    margin-bottom: var(--space-16);
+  }
+
+  .projectItem {
+    gap: var(--space-2);
+  }
+
+  .projectNumber {
+    min-width: 2ch;
+  }
+
+  .projectDots {
+    display: none;
+  }
+
+  .projectLink {
+    order: auto;
+  }
 }

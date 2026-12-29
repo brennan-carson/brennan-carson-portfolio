@@ -1,0 +1,40 @@
+.prompt {
+  display: flex;
+  gap: 0;
+  margin-bottom: var(--space-16);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  font-weight: normal;
+  letter-spacing: 0;
+  user-select: none;
+}
+
+.user {
+  font-weight: normal;
+}
+
+.separator {
+  font-weight: normal;
+}
+
+.path {
+  font-weight: normal;
+}
+
+.cursor {
+  display: inline-block;
+  animation: blink 1s infinite;
+  margin-left: 0.1em;
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}

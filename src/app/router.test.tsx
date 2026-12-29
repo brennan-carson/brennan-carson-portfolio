@@ -13,25 +13,17 @@ describe('app routing', () => {
 
     expect(screen.getByRole('heading', { level: 1, name: 'Brennan Carson' })).toBeInTheDocument();
     expect(screen.getByRole('navigation', { name: 'Primary' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'Projects' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { level: 2, name: 'Education' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /Software Engineer II, UPS/ })).toBeInTheDocument();
+    expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
     expect(
-      screen.getByText('Bachelor of Arts in Computer Science · GPA 3.7 / 4.0 · May 2025'),
+      screen.getByRole('heading', { level: 2, name: 'SELECTED PROJECTS' }),
     ).toBeInTheDocument();
-    expect(screen.getByText('In Development')).toBeInTheDocument();
-    expect(screen.getAllByText('Completed')).toHaveLength(2);
-    expect(screen.getAllByRole('link', { name: /LinkedIn/ })).toHaveLength(3);
-    expect(screen.getAllByRole('link', { name: /LinkedIn/ })[0]).toHaveAttribute(
-      'href',
-      'https://www.linkedin.com/in/robert-brennan-carson',
-    );
-    expect(screen.getAllByRole('link', { name: 'brennancarson3@gmail.com' })).toHaveLength(1);
-    expect(screen.getAllByRole('link', { name: 'Email' })).toHaveLength(1);
-    expect(screen.getByRole('link', { name: 'brennancarson3@gmail.com' })).toHaveAttribute(
-      'href',
-      'mailto:brennancarson3@gmail.com',
-    );
+    expect(screen.getByRole('heading', { level: 2, name: 'LATEST NOTES' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[ about me \]/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[ projects \]/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[ posts \]/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[ contact \]/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'LinkedIn' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'GitHub' })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /resume/i })).not.toBeInTheDocument();
     expect(document.querySelector('a[href^="tel:"]')).not.toBeInTheDocument();
     expect(document.body.textContent).not.toMatch(/\b\d{3}[).\s-]+\d{3}[.\s-]+\d{4}\b/);

@@ -1,4 +1,4 @@
-/* Global styles are limited to resets and element defaults; component styles live in CSS Modules. */
+/* Global styles — Retro terminal aesthetic */
 *,
 *::before,
 *::after {
@@ -6,8 +6,8 @@
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-height) + var(--space-4));
+  scroll-behavior: auto;
+  scroll-padding-top: var(--space-4);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -26,7 +26,8 @@ h2,
 h3 {
   margin: 0;
   line-height: 1.2;
-  letter-spacing: -0.01em;
+  letter-spacing: 0;
+  font-weight: normal;
 }
 
 p {
@@ -41,12 +42,23 @@ ul {
 
 a {
   color: var(--color-accent);
-  text-underline-offset: 0.2em;
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-accent);
+}
+
+a:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+a:focus-visible {
+  outline: 1px solid var(--color-focus);
+  outline-offset: 2px;
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
+  outline: 1px solid var(--color-focus);
+  outline-offset: 1px;
 }
 
 @media (prefers-reduced-motion: reduce) {
