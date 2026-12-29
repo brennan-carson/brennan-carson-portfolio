@@ -49,3 +49,5 @@ export const projects: readonly Project[] = [
 export function findProject(slug: string | undefined): Project | undefined {
   return projects.find((project) => project.slug === slug);
 }
+
+export const allProjects = projects;
