@@ -10,10 +10,9 @@
 .inner {
   display: flex;
   align-items: center;
-  gap: var(--space-4);
-  max-width: var(--content-width);
+  justify-content: center;
+  width: 100%;
   min-height: var(--header-height);
-  margin-inline: auto;
   padding: var(--space-2) var(--space-6);
 }
 

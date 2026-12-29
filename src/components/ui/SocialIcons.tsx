@@ -12,6 +12,7 @@ export function SocialIcons() {
           className={styles.icon}
           aria-label="LinkedIn"
         >
+          <span className={styles.bracket}>[</span>
           <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" className={styles.logo}>
             <path
               fill="currentColor"
@@ -26,6 +27,7 @@ export function SocialIcons() {
               .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"
             />
           </svg>
+          <span className={styles.bracket}>]</span>
         </a>
       )}
       <a
@@ -35,6 +37,7 @@ export function SocialIcons() {
         className={styles.icon}
         aria-label="GitHub"
       >
+        <span className={styles.bracket}>[</span>
         <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" className={styles.logo}>
           <path
             fill="currentColor"
@@ -48,6 +51,7 @@ export function SocialIcons() {
             8c0-4.42-3.58-8-8-8z"
           />
         </svg>
+        <span className={styles.bracket}>]</span>
       </a>
     </div>
   );

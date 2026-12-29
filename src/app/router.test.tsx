@@ -12,10 +12,10 @@ describe('app routing', () => {
 
     expect(screen.getByRole('heading', { level: 1, name: 'Brennan Carson' })).toBeInTheDocument();
     expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'About' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Projects' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Notes' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Contact' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[\s*about me\s*\]/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[\s*projects\s*\]/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[\s*posts\s*\]/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /\[\s*contact\s*\]/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'LinkedIn' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'GitHub' })).toBeInTheDocument();
     expect(
