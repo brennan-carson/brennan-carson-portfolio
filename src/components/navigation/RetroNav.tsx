@@ -8,26 +8,26 @@ interface RetroNavProps {
 export function RetroNav({ showPrompt = true }: RetroNavProps) {
   return (
     <nav className={styles.nav} aria-label="Main navigation">
-      {showPrompt && <span className={styles.prompt}>&gt;</span>}
+      {showPrompt && <span className={styles.prompt}>menu</span>}
       <ul className={styles.links}>
         <li>
           <Link to="/about" className={styles.link}>
-            [ about me ]
+            About
           </Link>
         </li>
         <li>
           <Link to="/projects" className={styles.link}>
-            [ projects ]
+            Projects
           </Link>
         </li>
         <li>
           <Link to="/notes" className={styles.link}>
-            [ posts ]
+            Notes
           </Link>
         </li>
         <li>
           <a href="mailto:brennancarson3@gmail.com" className={styles.link}>
-            [ contact ]
+            Contact
           </a>
         </li>
       </ul>

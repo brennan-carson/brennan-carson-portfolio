@@ -2,21 +2,21 @@
 :root {
   color-scheme: dark;
 
-  /* Terminal aesthetic: almost-black background, phosphor green accents, muted text */
-  --color-bg: #0a0e0a;
+  /* Terminal aesthetic: calm charcoal background with muted phosphor green accents */
+  --color-bg: #0d1110;
   --color-surface: transparent;
   --color-surface-hover: transparent;
-  --color-border: #33dd33;
-  --color-text: #d0d0d0;
-  --color-text-muted: #a0a0a0;
-  --color-accent: #3dd83d;
-  --color-accent-contrast: #0a0e0a;
+  --color-border: #5f7c64;
+  --color-text: #d3d5cf;
+  --color-text-muted: #adb3ac;
+  --color-accent: #7aa87a;
+  --color-accent-contrast: #0d1110;
   --color-warning-text: #d0d0d0;
   --color-warning-bg: transparent;
   --color-success-text: #d0d0d0;
   --color-success-bg: transparent;
   --color-neutral-bg: transparent;
-  --color-focus: #3dd83d;
+  --color-focus: #7aa87a;
 
   /* Monospaced fonts throughout - using 500 weight for more substance */
   --font-sans: 'IBM Plex Mono', 'Courier New', monospace;

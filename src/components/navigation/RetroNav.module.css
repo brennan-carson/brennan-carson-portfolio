@@ -4,7 +4,7 @@
   gap: var(--space-4);
   justify-content: center;
   flex-wrap: wrap;
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-4);
   font-family: var(--font-mono);
   font-size: var(--text-base);
 }
@@ -13,7 +13,8 @@
   color: var(--color-accent);
   margin-right: var(--space-2);
   user-select: none;
-  font-weight: 700;
+  font-weight: 500;
+  opacity: 0.9;
 }
 
 .links {
@@ -34,12 +35,14 @@
   white-space: nowrap;
   padding: 0;
   display: inline-block;
-  font-weight: 700;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
 }
 
 .link:hover {
-  background: var(--color-accent);
-  color: var(--color-bg);
+  background: transparent;
+  color: var(--color-text);
+  border-bottom-color: var(--color-accent);
 }
 
 .link:focus-visible {

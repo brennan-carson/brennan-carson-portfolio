@@ -1,40 +1,11 @@
 .prompt {
-  display: flex;
-  gap: 0;
+  display: inline-block;
   margin-bottom: var(--space-8);
   font-family: var(--font-mono);
   font-size: var(--text-sm);
   color: var(--color-accent);
-  font-weight: 700;
-  letter-spacing: 0;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   user-select: none;
-}
-
-.user {
-  font-weight: 700;
-}
-
-.separator {
-  font-weight: 700;
-}
-
-.path {
-  font-weight: 700;
-}
-
-.cursor {
-  display: inline-block;
-  animation: blink 1s infinite;
-  margin-left: 0.1em;
-}
-
-@keyframes blink {
-  0%,
-  50% {
-    opacity: 1;
-  }
-  51%,
-  100% {
-    opacity: 0;
-  }
 }

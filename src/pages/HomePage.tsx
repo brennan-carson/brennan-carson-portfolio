@@ -21,7 +21,7 @@ export function HomePage() {
       </section>
 
       {/* Navigation links */}
-      <RetroNav showPrompt={true} />
+      <RetroNav showPrompt={false} />
 
       {/* Social icons */}
       <SocialIcons />
@@ -37,7 +37,7 @@ export function HomePage() {
               <span className={styles.projectName}>{project.name}</span>
               <span className={styles.projectDots}></span>
               <a href={`/projects/${project.slug}`} className={styles.projectLink}>
-                [ VIEW ]
+                View project →
               </a>
             </li>
           ))}

@@ -16,10 +16,10 @@ describe('app routing', () => {
       screen.getByRole('heading', { level: 2, name: 'SELECTED PROJECTS' }),
     ).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 2, name: 'LATEST NOTES' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /\[ about me \]/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /\[ projects \]/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /\[ posts \]/ })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /\[ contact \]/ })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'About' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Projects' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Notes' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Contact' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'LinkedIn' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'GitHub' })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /resume/i })).not.toBeInTheDocument();
