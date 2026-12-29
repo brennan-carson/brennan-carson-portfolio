@@ -7,6 +7,19 @@
   padding-block: var(--space-12);
 }
 
+.article > a {
+  color: var(--color-accent);
+  border-bottom: 1px solid var(--color-accent);
+  text-decoration: none;
+  font-size: var(--text-sm);
+  margin-bottom: var(--space-2);
+}
+
+.article > a:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
 .header {
   display: flex;
   flex-wrap: wrap;
@@ -14,14 +27,22 @@
   gap: var(--space-3) var(--space-4);
 }
 
+.header h1 {
+  font-size: var(--text-2xl);
+  margin: 0;
+}
+
 .tagline {
-  color: var(--color-text-muted);
+  color: var(--color-accent);
   font-size: var(--text-lg);
+  margin: 0;
 }
 
 .subheading {
   margin-bottom: var(--space-2);
   font-size: var(--text-lg);
+  color: var(--color-accent);
+  margin-top: var(--space-4);
 }
 
 .tags,

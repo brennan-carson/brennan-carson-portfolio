@@ -1,7 +1,5 @@
 import { Link } from 'react-router-dom';
 import { site } from '../../data/site';
-import { ThemeToggle } from '../ui/ThemeToggle';
-import { PrimaryNav } from '../navigation/PrimaryNav';
 import styles from './Header.module.css';
 
 export function Header() {
@@ -11,8 +9,6 @@ export function Header() {
         <Link to="/" className={styles.brand}>
           {site.name}
         </Link>
-        <PrimaryNav />
-        <ThemeToggle />
       </div>
     </header>
   );
