@@ -1,4 +1,16 @@
 /* Global styles — Retro terminal aesthetic */
+@font-face {
+  font-family: 'Departure Mono';
+  src:
+    url('https://cdn.jsdelivr.net/gh/rektdeckard/departure-mono@main/public/assets/DepartureMono-Regular.woff2')
+      format('woff2'),
+    url('https://cdn.jsdelivr.net/gh/rektdeckard/departure-mono@main/public/assets/DepartureMono-Regular.woff')
+      format('woff');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {

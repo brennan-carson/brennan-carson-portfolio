@@ -18,9 +18,9 @@
   --color-neutral-bg: transparent;
   --color-focus: #7aa87a;
 
-  /* Monospaced fonts throughout - using 500 weight for more substance */
-  --font-sans: 'IBM Plex Mono', 'Courier New', monospace;
-  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  /* Departure Mono typography */
+  --font-sans: 'Departure Mono', 'IBM Plex Mono', 'Courier New', monospace;
+  --font-mono: 'Departure Mono', 'IBM Plex Mono', 'Courier New', monospace;
 
   --text-sm: 0.875rem;
   --text-base: 1rem;
