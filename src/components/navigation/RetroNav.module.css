@@ -4,7 +4,7 @@
   gap: var(--space-4);
   justify-content: center;
   flex-wrap: wrap;
-  margin-bottom: var(--space-12);
+  margin-bottom: var(--space-8);
   font-family: var(--font-mono);
   font-size: var(--text-base);
 }
@@ -13,6 +13,7 @@
   color: var(--color-accent);
   margin-right: var(--space-2);
   user-select: none;
+  font-weight: 700;
 }
 
 .links {
@@ -31,8 +32,9 @@
   border: none;
   font-family: var(--font-mono);
   white-space: nowrap;
-  padding: var(--space-2) var(--space-3);
+  padding: 0;
   display: inline-block;
+  font-weight: 700;
 }
 
 .link:hover {

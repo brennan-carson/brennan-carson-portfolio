@@ -1,8 +1,8 @@
 .container {
   display: flex;
-  gap: var(--space-6);
+  gap: var(--space-4);
   justify-content: center;
-  margin-bottom: var(--space-16);
+  margin-bottom: var(--space-8);
   flex-wrap: wrap;
 }
 
@@ -12,9 +12,10 @@
   border: none;
   font-family: var(--font-mono);
   font-size: var(--text-base);
-  padding: var(--space-2) var(--space-3);
+  padding: 0;
   display: inline-block;
   white-space: nowrap;
+  font-weight: 700;
 }
 
 .icon:hover {

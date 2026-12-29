@@ -8,17 +8,17 @@
   --color-surface-hover: transparent;
   --color-border: #33dd33;
   --color-text: #d0d0d0;
-  --color-text-muted: #808080;
-  --color-accent: #00ff00;
+  --color-text-muted: #a0a0a0;
+  --color-accent: #3dd83d;
   --color-accent-contrast: #0a0e0a;
   --color-warning-text: #d0d0d0;
   --color-warning-bg: transparent;
   --color-success-text: #d0d0d0;
   --color-success-bg: transparent;
   --color-neutral-bg: transparent;
-  --color-focus: #00ff00;
+  --color-focus: #3dd83d;
 
-  /* Monospaced fonts throughout */
+  /* Monospaced fonts throughout - using 500 weight for more substance */
   --font-sans: 'IBM Plex Mono', 'Courier New', monospace;
   --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
 
@@ -27,7 +27,7 @@
   --text-lg: 1.125rem;
   --text-xl: 1.5rem;
   --text-2xl: 2rem;
-  --text-hero: clamp(2.5rem, 1.5rem + 4vw, 4rem);
+  --text-hero: clamp(2.5rem, 1.5rem + 4vw, 3.5rem);
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
