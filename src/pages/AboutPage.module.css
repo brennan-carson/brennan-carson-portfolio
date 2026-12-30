@@ -28,6 +28,7 @@
   color: var(--color-text);
   line-height: 1.6;
   margin: 0;
+  font-family: 'Roboto Mono', var(--font-mono);
 }
 
 .heading {

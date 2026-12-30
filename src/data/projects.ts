@@ -22,7 +22,17 @@ export const projects: readonly Project[] = [
       'pytest',
       'GitHub Actions',
     ],
-    links: [],
+    links: [{ label: 'GitHub Repo', href: 'https://github.com/brennan-carson/watchtower' }],
+  },
+  {
+    slug: 'lantern-llm',
+    name: 'lantern-llm',
+    tagline: 'An early-stage LLM project focused on practical workflows and developer tooling.',
+    description:
+      'Early-stage and actively evolving. The project is currently in discovery/prototyping with core architecture and scope still being shaped, with an emphasis on practical LLM workflows and iterative experimentation.',
+    status: 'in-development',
+    technologies: ['Python', 'TypeScript', 'LLM APIs'],
+    links: [{ label: 'GitHub Repo', href: 'https://github.com/brennan-carson/lantern-llm' }],
   },
   {
     slug: 'fastapi-pdf-summarizer',
@@ -32,7 +42,7 @@ export const projects: readonly Project[] = [
       'Built a Docker-packaged PDF upload API with text extraction, recursive chunking, and multi-stage OpenAI summarization. It returns structured summaries and key takeaways, with input validation and error responses.',
     status: 'completed',
     technologies: ['Python', 'FastAPI', 'OpenAI API', 'Docker'],
-    links: [],
+    links: [{ label: 'GitHub Repo', href: 'https://github.com/brennan-carson/pdf-summarizer' }],
   },
   {
     slug: 'alfred',
@@ -42,7 +52,7 @@ export const projects: readonly Project[] = [
       'Built an event-driven GitHub integration that summarizes pull request descriptions and changed-file metadata, then posts AI summaries through the REST API. It validates signed webhooks, protects against duplicate events, and centralizes error handling.',
     status: 'completed',
     technologies: ['Node.js', 'Express', 'Octokit', 'OpenAI API'],
-    links: [],
+    links: [{ label: 'GitHub Repo', href: 'https://github.com/brennan-carson/alfred-bot' }],
   },
 ];
 

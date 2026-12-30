@@ -7,25 +7,20 @@ export function AboutPage() {
       <div className={styles.separator} />
       <section>
         <p>
-          I'm a software engineer passionate about building reliable systems and useful software.
-          With experience in full-stack development, cloud infrastructure, and system design, I
-          focus on writing clean, maintainable code and thoughtful architecture.
+          Hello! My name&apos;s Brennan, and I&apos;m currently working as a Software Engineer II at
+          UPS. Through my job, I&apos;ve gotten to work on a variety of things across software
+          development, AI, and cloud technologies.
         </p>
         <p>
-          In my work, I prioritize clarity, testability, and pragmatism. I enjoy tackling complex
-          problems, learning new technologies, and collaborating with others to build products that
-          matter.
+          Outside of work, I been trying to spend more time building projects, experimenting with
+          new technologies, and trying to become a better overall engineer. This portfolio is a
+          place to share some of that work and keep track of what I&apos;ve been working on. It&apos;s
+          also meant to be a mini-project of its own, giving me a chance to build and improve
+          something alongside other projects.
         </p>
-      </section>
-      <section>
-        <h2 className={styles.heading}>Technical Interests</h2>
-        <ul className={styles.list}>
-          <li>Distributed systems and reliability</li>
-          <li>Cloud infrastructure and DevOps</li>
-          <li>Full-stack web development</li>
-          <li>Performance optimization</li>
-          <li>System design and architecture</li>
-        </ul>
+        <p>
+          Take a look around, and please feel free to reach out to me via LinkedIn or email!
+        </p>
       </section>
     </article>
   );

@@ -29,12 +29,13 @@ export function RetroNav({ showPrompt = true }: RetroNavProps) {
           </Link>
         </li>
         <li>
-          <a href="mailto:brennancarson3@gmail.com" className={styles.link}>
+          <Link to="/contact" className={styles.link}>
             <span className={styles.bracket}>[</span> contact{' '}
             <span className={styles.bracket}>]</span>
-          </a>
+          </Link>
         </li>
       </ul>
+      {showPrompt && <span className={styles.spacer} aria-hidden="true" />}
     </nav>
   );
 }

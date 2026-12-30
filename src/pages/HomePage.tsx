@@ -16,7 +16,6 @@ export function HomePage() {
       <section className={styles.hero}>
         <h1 className={styles.name}>Brennan Carson</h1>
         <p className={styles.title}>Software Engineer</p>
-        <p className={styles.description}>Building reliable systems and useful software.</p>
       </section>
 
       <RetroNav showPrompt={true} />

@@ -5,9 +5,7 @@ export function NotesPage() {
     <div className={styles.page}>
       <h1>Notes</h1>
       <div className={styles.separator} />
-      <p className={styles.placeholder}>
-        Coming soon. Check back later for technical articles and development updates.
-      </p>
+      <p className={styles.placeholder}>Coming soon.</p>
     </div>
   );
 }

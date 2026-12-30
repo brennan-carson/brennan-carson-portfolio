@@ -1,19 +1,21 @@
 .nav {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto auto auto;
   align-items: center;
-  gap: var(--space-4);
   justify-content: center;
-  flex-wrap: wrap;
+  column-gap: var(--space-2);
   margin-bottom: var(--space-3);
   font-family: 'Silkscreen', var(--font-mono);
   font-size: var(--text-base);
+  width: 100%;
 }
 
 .prompt {
   color: var(--color-accent);
-  margin-right: var(--space-2);
   user-select: none;
   font-weight: 400;
+  width: 1ch;
+  text-align: center;
 }
 
 .links {
@@ -24,6 +26,10 @@
   padding: 0;
   flex-wrap: wrap;
   justify-content: center;
+}
+
+.spacer {
+  width: 1ch;
 }
 
 .link {
@@ -55,8 +61,13 @@
 
 @media (max-width: 768px) {
   .nav {
+    display: flex;
     flex-direction: column;
     gap: var(--space-3);
+  }
+
+  .spacer {
+    display: none;
   }
 
   .links {
