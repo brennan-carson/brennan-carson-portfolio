@@ -8,3 +8,5 @@ test-results
 .vscode/*
 !.vscode/extensions.json
 .DS_Store
+.PROJECT_ROADMAP.md
+.PROJECT_TRACKER.md

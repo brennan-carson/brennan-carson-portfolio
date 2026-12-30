@@ -1,0 +1,11 @@
+.prompt {
+  display: inline-block;
+  margin-bottom: var(--space-8);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  user-select: none;
+}

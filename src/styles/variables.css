@@ -1,31 +1,33 @@
-/* Design tokens. Dark is the default; the light theme overrides via [data-theme='light']. */
+/* Design tokens — Retro terminal aesthetic */
 :root {
   color-scheme: dark;
 
-  --color-bg: #0d1117;
-  --color-surface: #161b22;
-  --color-surface-hover: #1c2330;
-  --color-border: #30363d;
-  --color-text: #e6edf3;
-  --color-text-muted: #9da7b3;
-  --color-accent: #58a6ff;
-  --color-accent-contrast: #0d1117;
-  --color-warning-text: #e3b341;
-  --color-warning-bg: rgb(227 179 65 / 12%);
-  --color-success-text: #56d364;
-  --color-success-bg: rgb(86 211 100 / 12%);
-  --color-neutral-bg: rgb(157 167 179 / 12%);
-  --color-focus: #79c0ff;
+  /* Terminal aesthetic: calm charcoal background with muted phosphor green accents */
+  --color-bg: #0d1110;
+  --color-surface: transparent;
+  --color-surface-hover: transparent;
+  --color-border: #5f7c64;
+  --color-text: #d3d5cf;
+  --color-text-muted: #adb3ac;
+  --color-accent: #7aa87a;
+  --color-accent-contrast: #0d1110;
+  --color-warning-text: #d0d0d0;
+  --color-warning-bg: transparent;
+  --color-success-text: #d0d0d0;
+  --color-success-bg: transparent;
+  --color-neutral-bg: transparent;
+  --color-focus: #7aa87a;
 
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace;
+  /* Departure Mono typography */
+  --font-sans: 'Departure Mono', 'IBM Plex Mono', 'Courier New', monospace;
+  --font-mono: 'Departure Mono', 'IBM Plex Mono', 'Courier New', monospace;
 
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
   --text-xl: 1.5rem;
-  --text-2xl: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
-  --text-hero: clamp(2.25rem, 1.6rem + 3vw, 3.5rem);
+  --text-2xl: 2rem;
+  --text-hero: clamp(2.5rem, 1.5rem + 4vw, 3.5rem);
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -37,30 +39,12 @@
   --space-16: 4rem;
   --space-24: 6rem;
 
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-full: 999px;
+  /* No rounded corners in retro aesthetic */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-full: 0px;
 
-  --content-width: 68rem;
-  --header-height: 4rem;
-  --transition: 150ms ease;
-}
-
-:root[data-theme='light'] {
-  color-scheme: light;
-
-  --color-bg: #ffffff;
-  --color-surface: #f6f8fa;
-  --color-surface-hover: #eef1f4;
-  --color-border: #d0d7de;
-  --color-text: #1f2328;
-  --color-text-muted: #59636e;
-  --color-accent: #0969da;
-  --color-accent-contrast: #ffffff;
-  --color-warning-text: #7d4e00;
-  --color-warning-bg: rgb(212 167 44 / 18%);
-  --color-success-text: #1a7f37;
-  --color-success-bg: rgb(26 127 55 / 12%);
-  --color-neutral-bg: rgb(89 99 110 / 10%);
-  --color-focus: #0969da;
+  --content-width: 56rem;
+  --header-height: 2rem;
+  --transition: 0ms;
 }

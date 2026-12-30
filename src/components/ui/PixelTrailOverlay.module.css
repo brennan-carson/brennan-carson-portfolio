@@ -1,0 +1,68 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.particle {
+  position: fixed;
+  background: var(--particle-color, var(--color-accent));
+  transform: translate(-50%, -50%);
+  animation: pixel-fade var(--lifetime) linear forwards;
+}
+
+.ambientPixel {
+  position: fixed;
+  bottom: -8px;
+  background: #e6efe6;
+  opacity: var(--ambient-opacity, 0.35);
+  transform: translateX(-50%);
+  animation: ambient-rise var(--ambient-duration, 14s) linear infinite;
+  animation-delay: var(--ambient-delay, 0ms);
+}
+
+.indicator {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: var(--space-4);
+  margin: 0;
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes pixel-fade {
+  from {
+    opacity: var(--start-opacity, 1);
+    transform: translate(-50%, -50%);
+  }
+  to {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(0.65);
+  }
+}
+
+@keyframes ambient-rise {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%);
+  }
+  16% {
+    opacity: var(--ambient-opacity, 0.35);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--ambient-drift, 0px)), -110vh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce), (pointer: coarse) {
+  .ambientPixel {
+    display: none;
+    animation: none;
+  }
+}
