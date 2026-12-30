@@ -1,4 +1,4 @@
-import { useMemo, type CSSProperties } from 'react';
+import type { CSSProperties } from 'react';
 import type { PixelParticle } from '../../hooks/usePixelTrail';
 import styles from './PixelTrailOverlay.module.css';
 
@@ -7,20 +7,29 @@ interface PixelTrailOverlayProps {
   indicator: 'ON' | 'OFF' | null;
 }
 
+interface AmbientPixel {
+  id: number;
+  left: string;
+  size: number;
+  duration: string;
+  delay: string;
+  drift: string;
+  opacity: string;
+}
+
 export function PixelTrailOverlay({ particles, indicator }: PixelTrailOverlayProps) {
-  const ambientPixels = useMemo(
-    () =>
-      Array.from({ length: 16 }, (_, index) => ({
-        id: index,
-        left: `${Math.round(Math.random() * 100)}%`,
-        size: Math.round(2 + Math.random() * 2),
-        duration: `${Math.round(11 + Math.random() * 7)}s`,
-        delay: `${Math.round(Math.random() * 1400)}ms`,
-        drift: `${Math.round(-10 + Math.random() * 20)}px`,
-        opacity: `${(0.24 + Math.random() * 0.26).toFixed(2)}`,
-      })),
-    [],
-  );
+  const ambientPixels: AmbientPixel[] = Array.from({ length: 16 }, (_, index) => {
+    const seed = (index * 37 + 11) % 100;
+    return {
+      id: index,
+      left: `${seed}%`,
+      size: 2 + (index % 3),
+      duration: `${11 + (index % 7)}s`,
+      delay: `${index * 90}ms`,
+      drift: `${((index % 7) - 3) * 3}px`,
+      opacity: (0.24 + (index % 6) * 0.04).toFixed(2),
+    };
+  });
 
   return (
     <>

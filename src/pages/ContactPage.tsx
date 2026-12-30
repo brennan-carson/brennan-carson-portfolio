@@ -5,15 +5,14 @@ import styles from './ContactPage.module.css';
 export function ContactPage() {
   const [isEmailVisible, setIsEmailVisible] = useState(false);
   const [copied, setCopied] = useState(false);
+  const email = site.email ?? '';
 
   const handleCopyEmail = () => {
-    if (!site.email || typeof navigator === 'undefined' || !navigator.clipboard) {
-      return;
-    }
-
-    void navigator.clipboard.writeText(site.email).then(() => {
+    void navigator.clipboard.writeText(email).then(() => {
       setCopied(true);
-      window.setTimeout(() => setCopied(false), 1200);
+      window.setTimeout(() => {
+        setCopied(false);
+      }, 1200);
     });
   };
 
@@ -22,19 +21,21 @@ export function ContactPage() {
       <h1>Contact</h1>
       <div className={styles.separator} />
       <ul className={styles.links}>
-        {site.email && (
+        {email && (
           <li>
             <button
               type="button"
               className={styles.action}
-              onClick={() => setIsEmailVisible((previous) => !previous)}
+              onClick={() => {
+                setIsEmailVisible((previous) => !previous);
+              }}
               aria-expanded={isEmailVisible}
             >
               📧 Email
             </button>
             {isEmailVisible && (
               <button type="button" className={styles.action} onClick={handleCopyEmail}>
-                {site.email}
+                {email}
               </button>
             )}
             {copied && <span className={styles.copied}>Copied</span>}
