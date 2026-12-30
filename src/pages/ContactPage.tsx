@@ -12,7 +12,7 @@ export function ContactPage() {
       setCopied(true);
       window.setTimeout(() => {
         setCopied(false);
-      }, 1200);
+      }, 1400);
     });
   };
 
@@ -28,6 +28,7 @@ export function ContactPage() {
               className={styles.action}
               onClick={() => {
                 setIsEmailVisible((previous) => !previous);
+                setCopied(false);
               }}
               aria-expanded={isEmailVisible}
             >
@@ -38,7 +39,11 @@ export function ContactPage() {
                 {email}
               </button>
             )}
-            {copied && <span className={styles.copied}>Copied</span>}
+            {copied && (
+              <span className={styles.copied} role="status" aria-live="polite">
+                Copied email
+              </span>
+            )}
           </li>
         )}
         {site.linkedinUrl && (
