@@ -14,13 +14,11 @@ export function AboutPage() {
         <p>
           Outside of work, I been trying to spend more time building projects, experimenting with
           new technologies, and trying to become a better overall engineer. This portfolio is a
-          place to share some of that work and keep track of what I&apos;ve been working on. It&apos;s
-          also meant to be a mini-project of its own, giving me a chance to build and improve
-          something alongside other projects.
+          place to share some of that work and keep track of what I&apos;ve been working on.
+          It&apos;s also meant to be a mini-project of its own, giving me a chance to build and
+          improve something alongside other projects.
         </p>
-        <p>
-          Take a look around, and please feel free to reach out to me via LinkedIn or email!
-        </p>
+        <p>Take a look around, and please feel free to reach out to me via LinkedIn or email!</p>
       </section>
     </article>
   );
