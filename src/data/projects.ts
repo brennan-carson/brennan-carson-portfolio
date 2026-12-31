@@ -3,6 +3,7 @@ import type { Project } from '../types/project';
 export const projects: readonly Project[] = [
   {
     slug: 'watchtower',
+    emoji: '🗼',
     name: 'Watchtower',
     tagline: 'A full-stack learning platform for structured lessons and interactive exercises.',
     description:
@@ -26,6 +27,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'lantern-llm',
+    emoji: '💡',
     name: 'lantern-llm',
     tagline: 'An early-stage LLM project focused on practical workflows and developer tooling.',
     description:
@@ -36,6 +38,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'fastapi-pdf-summarizer',
+    emoji: '📄',
     name: 'FastAPI PDF Summarizer',
     tagline: 'A PDF summarization API with structured output.',
     description:
@@ -46,6 +49,7 @@ export const projects: readonly Project[] = [
   },
   {
     slug: 'alfred',
+    emoji: '🤖',
     name: 'Alfred',
     tagline: 'An AI assistant that summarizes GitHub pull requests.',
     description:
