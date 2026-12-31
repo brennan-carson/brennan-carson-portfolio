@@ -3,7 +3,7 @@ import styles from './AboutPage.module.css';
 export function AboutPage() {
   return (
     <article className={styles.article}>
-      <h1>About Me</h1>
+      <h1>About Me 📖</h1>
       <div className={styles.separator} />
       <section>
         <p>
