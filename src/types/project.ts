@@ -8,6 +8,7 @@ export interface ProjectLink {
 export interface Project {
   /** URL segment for /projects/:slug. */
   slug: string;
+  emoji: string;
   name: string;
   tagline: string;
   description: string;

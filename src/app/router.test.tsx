@@ -33,6 +33,10 @@ describe('app routing', () => {
     renderAt('/projects/watchtower');
 
     expect(screen.getByRole('heading', { level: 1, name: 'Watchtower' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: '← All projects' })).toHaveAttribute(
+      'href',
+      '/projects',
+    );
   });
 
   it('renders the not-found page for unknown project slugs and routes', () => {
