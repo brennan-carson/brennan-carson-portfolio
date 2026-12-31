@@ -37,6 +37,22 @@ export const projects: readonly Project[] = [
     links: [{ label: 'GitHub Repo', href: 'https://github.com/brennan-carson/lantern-llm' }],
   },
   {
+    slug: 'brennan-carson-portfolio',
+    emoji: '🧑‍💻',
+    name: 'This Portfolio!',
+    tagline: 'A retro-inspired personal portfolio built as an evolving engineering project.',
+    description:
+      'This site serves as both a professional portfolio and an active project. It highlights experience and project work while also functioning as a place to iterate on UI systems, accessibility, testing, routing, and CI/CD deployment practices over time.',
+    status: 'in-development',
+    technologies: ['React', 'TypeScript', 'Vite', 'Vitest', 'Playwright', 'GitHub Actions'],
+    links: [
+      {
+        label: 'GitHub Repo',
+        href: 'https://github.com/brennan-carson/brennan-carson-portfolio',
+      },
+    ],
+  },
+  {
     slug: 'fastapi-pdf-summarizer',
     emoji: '📄',
     name: 'FastAPI PDF Summarizer',
