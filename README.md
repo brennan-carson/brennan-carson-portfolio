@@ -54,7 +54,7 @@ npm run build     # output in dist/
 npm run preview   # optional local check of dist/
 ```
 
-GitHub Pages deploys the site at `https://brennan-carson.github.io/brennan-carson-portfolio/`. The workflow sets `VITE_BASE_PATH=/brennan-carson-portfolio/` for the production build and publishes only after all quality checks pass. To enable deployment, set the repository's Pages source to **GitHub Actions** in Settings → Pages.
+GitHub Pages deploys the site at `https://brennancarson.dev` (with `https://www.brennancarson.dev` also resolving). The workflow sets `VITE_BASE_PATH=/` for the production build and publishes only after all quality checks pass. To enable deployment, set the repository's Pages source to **GitHub Actions** in Settings → Pages.
 
 ## Documentation
 
