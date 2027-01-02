@@ -27,7 +27,7 @@ jobs:
         uses: actions/configure-pages@v6
       - run: npm run build
         env:
-          VITE_BASE_PATH: /brennan-carson-portfolio/
+          VITE_BASE_PATH: /
       - name: Prepare Pages fallback
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: cp dist/index.html dist/404.html
